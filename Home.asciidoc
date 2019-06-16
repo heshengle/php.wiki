@@ -2,4 +2,8 @@
 
  npm i -g cnpm
 
-cnpm install vue
+ cnpm install vue
+
+ npm install -g cnpm --registry=https://registry.npm.taobao.org
+
+ 
